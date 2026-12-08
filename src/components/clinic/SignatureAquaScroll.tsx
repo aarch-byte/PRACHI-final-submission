@@ -42,7 +42,6 @@ export function SignatureAquaScroll({ onNavigate }: SignatureAquaScrollProps) {
     <section
       ref={containerRef}
       aria-labelledby="aqua-story-heading"
-      data-cursor-mode="aqua"
       className="border-y border-[#DCE6E1] bg-[#E7F0EC] py-20 sm:py-24"
     >
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6">

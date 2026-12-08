@@ -97,51 +97,6 @@
   transform: translateY(0);
 }
 
-@media (pointer: fine) and (hover: hover) {
-  html.has-medical-cursor,
-  html.has-medical-cursor body,
-  html.has-medical-cursor a,
-  html.has-medical-cursor button,
-  html.has-medical-cursor [role="button"],
-  html.has-medical-cursor label {
-    cursor: none !important;
-  }
-
-  html.has-medical-cursor input[type="text"],
-  html.has-medical-cursor input[type="tel"],
-  html.has-medical-cursor input[type="email"],
-  html.has-medical-cursor input[type="search"],
-  html.has-medical-cursor input[type="url"],
-  html.has-medical-cursor input[type="password"],
-  html.has-medical-cursor input[type="number"],
-  html.has-medical-cursor textarea {
-    cursor: text !important;
-  }
-
-  html.has-medical-cursor select {
-    cursor: pointer !important;
-  }
-}
-
-@keyframes medical-cursor-ripple {
-  0% {
-    transform: translate(-50%, -50%) scale(0.45);
-    opacity: 0.72;
-  }
-  100% {
-    transform: translate(-50%, -50%) scale(2.15);
-    opacity: 0;
-  }
-}
-
-.medical-cursor-pulse {
-  width: 28px;
-  height: 28px;
-  border-width: 1.5px;
-  border-style: solid;
-  animation: medical-cursor-ripple 440ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

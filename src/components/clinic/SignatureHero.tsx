@@ -42,7 +42,6 @@ export function SignatureHero({ onNavigate }: SignatureHeroProps) {
   return (
     <section
       aria-labelledby="sanmati-hero-heading"
-      data-cursor-tone="dark"
       className="relative overflow-hidden bg-[#0F2722] text-white"
     >
       {/* Subtle Full-Bleed Editorial Clinical Photography with Serene Radial Scrim */}
@@ -218,7 +217,6 @@ export function SignatureHero({ onNavigate }: SignatureHeroProps) {
 
           <button
             type="button"
-            data-cursor-mode="aqua"
             onClick={() => onNavigate('aqua-therapy')}
             className="inline-flex h-12 items-center gap-2 rounded-full border border-white/30 bg-white/8 px-6 text-[14.5px] font-medium text-white backdrop-blur-xs transition-colors duration-200 hover:border-[#7DD3FC]/70 hover:bg-white/16"
           >

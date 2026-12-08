@@ -14,7 +14,6 @@ import { AboutPage } from './components/clinic/AboutPage';
 import { ResourcesPage } from './components/clinic/ResourcesPage';
 import { ContactPage } from './components/clinic/ContactPage';
 import { DossierPage } from './components/clinic/DossierPage';
-import { MedicalCursor } from './components/clinic/MedicalCursor';
 import {
   buildClinicHash,
   parseClinicHash,
@@ -58,7 +57,6 @@ export default function App() {
   return (
     <ClinicLanguageProvider>
       <div className="flex min-h-screen flex-col bg-[#FBF9F5] text-[#1C1917]">
-        <MedicalCursor />
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-[#122B24] focus:px-4 focus:py-2 focus:text-[13px] focus:font-semibold focus:text-white"

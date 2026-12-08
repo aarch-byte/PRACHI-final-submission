@@ -94,7 +94,6 @@ export function ServiceCard({ service, index, onNavigate, isCurrent = false }: S
   return (
     <ScrollRevealer delayMs={(index % 3) * 75} className="h-full">
       <article
-        data-cursor-mode={isAqua ? 'aqua' : undefined}
         className={`group flex h-full flex-col overflow-hidden rounded-xl border bg-white transition-all duration-200 hover:shadow-[0_12px_32px_rgba(18,43,36,0.06)] ${
           isCurrent
             ? 'border-[#14532D] ring-1 ring-[#14532D]/15'
